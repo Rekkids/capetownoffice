@@ -13,22 +13,12 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://capetownoffice.com/events</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://capetownoffice.com/east-city</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://capetownoffice.com/about</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://capetownoffice.com/faqs</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -43,11 +33,6 @@
     <loc>https://capetownoffice.com/blog</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://capetownoffice.com/blog/where-roeland-meets-harrington</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://capetownoffice.com/blog/digital-nomad-visa</loc>

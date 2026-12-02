@@ -47,7 +47,7 @@
     },
     {
       "source": "/faqs/",
-      "destination": "/faqs",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -92,7 +92,7 @@
     },
     {
       "source": "/ufaqs/loadshedding/",
-      "destination": "/faqs",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -102,22 +102,22 @@
     },
     {
       "source": "/ufaqs/parking/",
-      "destination": "/faqs",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/ufaqs/can-colleagues-spend-time-with-me-at-the-office/",
-      "destination": "/faqs",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/ufaqs/can-two-of-us-share-a-membership/",
-      "destination": "/faqs",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/where-roeland-meets-harrington/",
-      "destination": "/blog/where-roeland-meets-harrington",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -362,7 +362,7 @@
     },
     {
       "source": "/community-events-social-activities/",
-      "destination": "/events",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -607,6 +607,31 @@
     },
     {
       "source": "/test-booking/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/where-roeland-meets-harrington",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/where-roeland-meets-harrington/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/faqs",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/events",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/events/",
       "destination": "/",
       "permanent": true
     }
