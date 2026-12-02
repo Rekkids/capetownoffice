@@ -160,6 +160,7 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
   border: 0;
 }
 
+
 /* Episode cards, richer layout (Dec 2026) */
 .episodes-intro { font-size: 0.95rem; color: var(--mid); line-height: 1.7; max-width: 620px; margin: -8px 0 32px; }
 .episode-list { gap: 28px; }
@@ -178,6 +179,13 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
 .ep-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
 .ep-links a { font-size: 0.82rem; font-weight: 700; color: var(--orange); text-decoration: none; }
 .ep-links a:hover { text-decoration: underline; }
+.yt-facade img { transform: scale(1.16); }
+.yt-facade:hover img { opacity: 1; transform: scale(1.2); }
+.yt-facade img { transition: transform 0.4s ease; }
+.yt-label { position: absolute; left: 0; right: 0; bottom: 0; padding: 48px 20px 16px; background: linear-gradient(to top, rgba(45,45,45,0.92) 0%, rgba(45,45,45,0.55) 55%, rgba(45,45,45,0) 100%); display: flex; flex-direction: column; gap: 2px; pointer-events: none; }
+.yt-label-ep { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #E8860A; }
+.yt-label-guest { font-size: 1.15rem; font-weight: 700; color: #fff; line-height: 1.2; }
+.episode-item.featured .yt-label-guest { font-size: 1.6rem; }
 @media (max-width: 768px) {
   .episode-item { grid-template-columns: 1fr; }
   .episode-item .yt-facade { aspect-ratio: 16/9; min-height: 0; height: auto; }
@@ -242,6 +250,7 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
       <article class="episode-item featured" id="episode-12">
         <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/WWkiyVPDkR0?si=_Dsm-abE13ob8ScP&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 12 with Andrew Wolhuter">
           <img src="https://i.ytimg.com/vi/WWkiyVPDkR0/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 12 with Andrew Wolhuter" loading="lazy">
+          <div class="yt-label"><span class="yt-label-ep">Episode 12</span><span class="yt-label-guest">Andrew Wolhuter</span></div>
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
@@ -262,6 +271,7 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
       <article class="episode-item" id="episode-11">
         <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/-FM5FDrid80?si=-_XvSDKQMwcyrkRI&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 11 with Greg Kempe">
           <img src="https://i.ytimg.com/vi/-FM5FDrid80/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 11 with Greg Kempe" loading="lazy">
+          <div class="yt-label"><span class="yt-label-ep">Episode 11</span><span class="yt-label-guest">Greg Kempe</span></div>
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
@@ -279,6 +289,7 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
       <article class="episode-item" id="episode-10">
         <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/Xg0zzuZ1Jf0?si=RMgLIdHodWk8mifM&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 10 with Krysia Narramore">
           <img src="https://i.ytimg.com/vi/Xg0zzuZ1Jf0/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 10 with Krysia Narramore" loading="lazy">
+          <div class="yt-label"><span class="yt-label-ep">Episode 10</span><span class="yt-label-guest">Krysia Narramore</span></div>
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
@@ -296,6 +307,7 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
       <article class="episode-item" id="episode-9">
         <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/1ZLrUjwwJ-Q?si=kXMMZEoum2RGUAvK&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 9 with Nat Chrzanowska">
           <img src="https://i.ytimg.com/vi/1ZLrUjwwJ-Q/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 9 with Nat Chrzanowska" loading="lazy">
+          <div class="yt-label"><span class="yt-label-ep">Episode 9</span><span class="yt-label-guest">Nat Chrzanowska</span></div>
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
@@ -313,6 +325,7 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
       <article class="episode-item" id="episode-8">
         <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/N4V4JJ7EByY?si=P_15ZSeBDOHwuGuk&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 8 with Stuart Fairbairns">
           <img src="https://i.ytimg.com/vi/N4V4JJ7EByY/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 8 with Stuart Fairbairns" loading="lazy">
+          <div class="yt-label"><span class="yt-label-ep">Episode 8</span><span class="yt-label-guest">Stuart Fairbairns</span></div>
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
@@ -330,6 +343,7 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
       <article class="episode-item" id="episode-7">
         <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/NHsLd5WfP_U?si=YKGr0Gy7usKjSZ1i&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 7 with Andre Timms">
           <img src="https://i.ytimg.com/vi/NHsLd5WfP_U/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 7 with Andre Timms" loading="lazy">
+          <div class="yt-label"><span class="yt-label-ep">Episode 7</span><span class="yt-label-guest">Andre Timms</span></div>
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
@@ -347,6 +361,7 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
       <article class="episode-item" id="episode-6">
         <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/6NB80aFf-OE?si=Tt3ec9GtufKBkVg6&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 6 with Thorsten Rauser">
           <img src="https://i.ytimg.com/vi/6NB80aFf-OE/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 6 with Thorsten Rauser" loading="lazy">
+          <div class="yt-label"><span class="yt-label-ep">Episode 6</span><span class="yt-label-guest">Thorsten Rauser</span></div>
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
@@ -364,6 +379,7 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
       <article class="episode-item" id="episode-5">
         <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/aYuK4gl20VQ?si=JrW4xR3w06LhlNtP&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 5 with Tanya Chikopera">
           <img src="https://i.ytimg.com/vi/aYuK4gl20VQ/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 5 with Tanya Chikopera" loading="lazy">
+          <div class="yt-label"><span class="yt-label-ep">Episode 5</span><span class="yt-label-guest">Tanya Chikopera</span></div>
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
@@ -381,6 +397,7 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
       <article class="episode-item" id="episode-4">
         <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/9Ya17fyAAuc?si=GAoxT7BAki07Q4jX&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 4 with Igarashi Harumi">
           <img src="https://i.ytimg.com/vi/9Ya17fyAAuc/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 4 with Igarashi Harumi" loading="lazy">
+          <div class="yt-label"><span class="yt-label-ep">Episode 4</span><span class="yt-label-guest">Igarashi Harumi</span></div>
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
@@ -398,6 +415,7 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
       <article class="episode-item" id="episode-3">
         <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/xek_0yd-jsw?si=TxNDNRjONHZ3NLTN&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 3 with Jordan Levinson">
           <img src="https://i.ytimg.com/vi/xek_0yd-jsw/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 3 with Jordan Levinson" loading="lazy">
+          <div class="yt-label"><span class="yt-label-ep">Episode 3</span><span class="yt-label-guest">Jordan Levinson</span></div>
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
@@ -415,6 +433,7 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
       <article class="episode-item" id="episode-2">
         <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/Xnt4zBMexps?si=HJr2fbGXBZcVbgm-&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 2 with Mark Risk">
           <img src="https://i.ytimg.com/vi/Xnt4zBMexps/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 2 with Mark Risk" loading="lazy">
+          <div class="yt-label"><span class="yt-label-ep">Episode 2</span><span class="yt-label-guest">Mark Risk</span></div>
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
@@ -432,6 +451,7 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
       <article class="episode-item" id="episode-1">
         <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/d9gXaH6AocM?si=4rhkE5Nck_8kA5L3&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 1 with Mark Risk">
           <img src="https://i.ytimg.com/vi/d9gXaH6AocM/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 1 with Mark Risk" loading="lazy">
+          <div class="yt-label"><span class="yt-label-ep">Episode 1</span><span class="yt-label-guest">Mark Risk</span></div>
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
