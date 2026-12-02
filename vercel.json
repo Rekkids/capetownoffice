@@ -17,32 +17,32 @@
     },
     {
       "source": "/daypass/",
-      "destination": "/day-pass",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/podcast-studio/",
-      "destination": "/podcast-studio",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/hybrid-coworking/",
-      "destination": "/hybrid-coworking",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/dedicatedcoworkingoffice/",
-      "destination": "/dedicated",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/viewingandtourbooking/",
-      "destination": "/book-a-viewing",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/booking/",
-      "destination": "/book-a-viewing",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -52,12 +52,12 @@
     },
     {
       "source": "/members/",
-      "destination": "/membership",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/sign-up/",
-      "destination": "/flexi-enquiry",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -67,7 +67,7 @@
     },
     {
       "source": "/thank-you/",
-      "destination": "/thank-you",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -77,12 +77,12 @@
     },
     {
       "source": "/poa/",
-      "destination": "/membership",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/internet/",
-      "destination": "/membership",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -97,7 +97,7 @@
     },
     {
       "source": "/ufaqs/day-pass/",
-      "destination": "/day-pass",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -487,6 +487,126 @@
     },
     {
       "source": "/password-reset/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/membership",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/membership/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/hybrid-coworking",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/dedicated",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/dedicated/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/day-pass",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/day-pass/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/teams",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/teams/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/book-a-viewing",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/book-a-viewing/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/flexi-enquiry",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/flexi-enquiry/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/podcast-studio",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/spring2026",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/spring2026/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/shared-office-space-cape-town",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/shared-office-space-cape-town/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/thank-you",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/closing",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/closing/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/test-booking.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/test-booking",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/test-booking/",
       "destination": "/",
       "permanent": true
     }

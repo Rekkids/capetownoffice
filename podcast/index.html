@@ -9,20 +9,20 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon/apple-touch-icon.png">
 <link rel="manifest" href="/images/favicon/site.webmanifest">
 <title>Who's Behind the Desk | CTO Members' Podcast | Cape Town Office</title>
-<meta name="description" content="Who's Behind the Desk is the Cape Town Office members' podcast. Real conversations with the people who work here. Hosted by Lizelle van Rhyn. Watch on YouTube.">
+<meta name="description" content="Who's Behind the Desk is the Cape Town Office members' podcast. Real conversations with the people behind the desks at Cape Town Office. Hosted by Lizelle van Rhyn. Watch on YouTube.">
 
 <!-- Social share preview (Facebook, LinkedIn, WhatsApp) -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://capetownoffice.com/podcast">
 <meta property="og:title" content="Who's Behind the Desk | CTO Members' Podcast | Cape Town Office">
-<meta property="og:description" content="Who's Behind the Desk is the Cape Town Office members' podcast. Real conversations with the people who work here. Hosted by Lizelle van Rhyn. Watch on YouTube.">
+<meta property="og:description" content="Who's Behind the Desk is the Cape Town Office members' podcast. Real conversations with the people behind the desks at Cape Town Office. Hosted by Lizelle van Rhyn. Watch on YouTube.">
 <meta property="og:image" content="https://e5bpg0wntz.ufs.sh/f/aX2oKgJjIq9nBCQPDurez2JMVYosrLKNqm9iTUnc5XuIfp4E">
 <meta property="og:site_name" content="Cape Town Office">
 
 <!-- Twitter Card, same content as above -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Who's Behind the Desk | CTO Members' Podcast | Cape Town Office">
-<meta name="twitter:description" content="Who's Behind the Desk is the Cape Town Office members' podcast. Real conversations with the people who work here. Hosted by Lizelle van Rhyn. Watch on YouTube.">
+<meta name="twitter:description" content="Who's Behind the Desk is the Cape Town Office members' podcast. Real conversations with the people behind the desks at Cape Town Office. Hosted by Lizelle van Rhyn. Watch on YouTube.">
 <meta name="twitter:image" content="https://e5bpg0wntz.ufs.sh/f/aX2oKgJjIq9nBCQPDurez2JMVYosrLKNqm9iTUnc5XuIfp4E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -159,6 +159,29 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
   width: 100%; height: 100%;
   border: 0;
 }
+
+/* Episode cards, richer layout (Dec 2026) */
+.episodes-intro { font-size: 0.95rem; color: var(--mid); line-height: 1.7; max-width: 620px; margin: -8px 0 32px; }
+.episode-list { gap: 28px; }
+.episode-item { display: grid; grid-template-columns: 5fr 6fr; align-items: stretch; }
+.episode-item .yt-facade { height: 100%; min-height: 240px; padding-bottom: 0; aspect-ratio: auto; }
+.episode-item.featured { grid-template-columns: 1fr; border-top: 3px solid var(--orange); }
+.episode-item.featured .yt-facade { aspect-ratio: 16/9; min-height: 0; height: auto; }
+.episode-item.featured .episode-title { font-size: 1.45rem; }
+.episode-title { margin: 0 0 10px; }
+.ep-guest { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; margin-bottom: 12px; }
+.ep-guest-name { font-weight: 700; font-size: 0.9rem; color: var(--charcoal); }
+.ep-guest-role { font-size: 0.82rem; color: var(--mid); }
+.ep-summary { font-size: 0.9rem; color: var(--body); line-height: 1.7; margin-bottom: 14px; }
+.ep-topics { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; padding: 0; }
+.ep-topics li { font-size: 0.72rem; font-weight: 600; color: var(--charcoal); background: var(--bg); border: 1px solid var(--rule); border-radius: 20px; padding: 3px 10px; }
+.ep-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.ep-links a { font-size: 0.82rem; font-weight: 700; color: var(--orange); text-decoration: none; }
+.ep-links a:hover { text-decoration: underline; }
+@media (max-width: 768px) {
+  .episode-item { grid-template-columns: 1fr; }
+  .episode-item .yt-facade { aspect-ratio: 16/9; min-height: 0; height: auto; }
+}
 </style>
 <!-- Google Analytics GA4 -->
 <script src="/js/site-common.js"></script>
@@ -169,11 +192,11 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
 <nav>
   <a href="/" class="nav-logo">Cape Town <span>Office</span></a>
   <ul class="nav-links">
-    <li><a href="/membership">Membership</a></li>
-    <li><a href="/teams">Teams & Projects</a></li>
-    <li><a href="/podcast-studio">Podcast Studio</a></li>
-    <li><a href="/day-pass">Day Pass</a></li>
-    <li><a href="/book-a-viewing" class="nav-cta">Book a viewing</a></li>
+    <li><a href="/about">About</a></li>
+    <li><a href="/podcast">Podcast</a></li>
+    <li><a href="/gallery">Gallery</a></li>
+    <li><a href="/blog">Blog</a></li>
+    <li><a href="/#subscribe" class="nav-cta">Subscribe</a></li>
   </ul>
   <button class="hamburger" onclick="toggleMenu()" aria-label="Open menu">
     <span></span><span></span><span></span>
@@ -181,11 +204,11 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
 </nav>
 
 <div class="mobile-menu" id="mobile-menu">
-  <a href="/membership" onclick="closeMenu()">Membership</a>
-  <a href="/teams" onclick="closeMenu()">Teams & Projects</a>
-  <a href="/podcast-studio" onclick="closeMenu()">Podcast Studio</a>
-  <a href="/day-pass" onclick="closeMenu()">Day Pass</a>
-  <a href="/book-a-viewing" onclick="closeMenu()">Book a viewing</a>
+  <a href="/about" onclick="closeMenu()">About</a>
+  <a href="/podcast" onclick="closeMenu()">Podcast</a>
+  <a href="/gallery" onclick="closeMenu()">Gallery</a>
+  <a href="/blog" onclick="closeMenu()">Blog</a>
+  <a href="/#subscribe" onclick="closeMenu()">Subscribe</a>
 </div>
 
 <!-- PAGE HERO -->
@@ -193,7 +216,7 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
   <img src="/images/cto-logo-hero.png" alt="Cape Town Office logo" class="page-hero-logo">
   <span class="page-hero-eyebrow">Cape Town Office &middot; Members' Podcast</span>
   <h1>Who's Behind <em>the Desk</em></h1>
-  <p>Recorded in the CTO podcast studio, with CTO members and hosted by founder Lizelle van Rhyn. Real conversations with the people who work here -- what they do, how they got here, and what drives them.</p>
+  <p>Recorded in the Cape Town Office studio and hosted by founder Lizelle van Rhyn. Real conversations with the people behind the desks -- what they do, how they got there, and what drives them.</p>
   <div class="listen-links">
     <a href="https://www.youtube.com/watch?v=-pRn18pUXAw&list=PLw_xt8MlppYLWimYcwPmuQEZIUnYjGtKr" target="_blank" rel="noopener" class="listen-btn youtube">
       &#9654; Watch on YouTube
@@ -211,179 +234,217 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
 <main id="main-content">
 <section class="episodes">
   <div class="wrap">
-    <span class="section-label">All episodes</span>
-    <h2 class="section-h2">12 episodes and counting</h2>
-
+    <span class="section-label">Latest episode</span>
+    <h2 class="section-h2">Twelve conversations from behind the desk</h2>
+    <p class="episodes-intro">Recorded in the Cape Town Office studio at 62 Roeland Street between 2025 and 2026. Founders, coaches, creators and specialists, talking about what they do and how they got there.</p>
     <div class="episode-list">
-
       <!-- EP 12 -->
-      <div class="episode-item">
-        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/WWkiyVPDkR0?si=_Dsm-abE13ob8ScP&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk EP12">
-          <img src="https://i.ytimg.com/vi/WWkiyVPDkR0/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk EP12 with Andrew Wolhuter" loading="lazy">
+      <article class="episode-item featured" id="episode-12">
+        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/WWkiyVPDkR0?si=_Dsm-abE13ob8ScP&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 12 with Andrew Wolhuter">
+          <img src="https://i.ytimg.com/vi/WWkiyVPDkR0/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 12 with Andrew Wolhuter" loading="lazy">
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
         </div>
         <div class="episode-body">
-          <span class="episode-num">Episode 12</span>
-          <div class="episode-title">From Cabin Crew to Leadership Speaker: Andrew Wolhuter on Never Following a Plan (Part 1)</div>
+          <span class="episode-num">Episode 12 &middot; 25 September 2026</span>
+          <h3 class="episode-title">From Cabin Crew to Leadership Speaker: Andrew Wolhuter on Never Following a Plan (Part 1)</h3>
+          <div class="ep-guest"><span class="ep-guest-name">Andrew Wolhuter</span><span class="ep-guest-role">Leadership consultant and speaker</span></div>
+          <p class="ep-summary">Andrew joined cabin crew at 19 and flew for eleven years before moving into learning and development. Today he consults and speaks on leadership for clients including Porsche, Amazon and KPMG. We talk about whether a degree still pays off when so many graduates can&#x27;t find work, and what South Africa lost when its industry training boards went.</p>
+          <ul class="ep-topics" aria-label="Topics"><li>Career pivots</li><li>Leadership development</li><li>Is university still worth it?</li><li>Training and retention</li></ul>
+          <div class="ep-links"><a href="https://andrewwolhuter.com/" target="_blank" rel="noopener">andrewwolhuter.com &rarr;</a><a href="https://www.youtube.com/watch?v=WWkiyVPDkR0" target="_blank" rel="noopener">Watch on YouTube &rarr;</a></div>
         </div>
-      </div>
-
+      </article>
+    </div>
+    <span class="section-label" style="margin-top:56px;">All episodes</span>
+    <div class="episode-list">
       <!-- EP 11 -->
-      <div class="episode-item">
-        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/-FM5FDrid80?si=-_XvSDKQMwcyrkRI&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk EP11">
-          <img src="https://i.ytimg.com/vi/-FM5FDrid80/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk EP11" loading="lazy">
+      <article class="episode-item" id="episode-11">
+        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/-FM5FDrid80?si=-_XvSDKQMwcyrkRI&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 11 with Greg Kempe">
+          <img src="https://i.ytimg.com/vi/-FM5FDrid80/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 11 with Greg Kempe" loading="lazy">
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
         </div>
         <div class="episode-body">
-          <span class="episode-num">Episode 11</span>
-          <div class="episode-title">"They Don't Know the Law Applies to Them": Digitizing Africa's Legal System</div>
+          <span class="episode-num">Episode 11 &middot; 28 August 2026</span>
+          <h3 class="episode-title">“They Don&#x27;t Know the Law Applies to Them”: Digitizing Africa&#x27;s Legal System</h3>
+          <div class="ep-guest"><span class="ep-guest-name">Greg Kempe</span><span class="ep-guest-role">Co-founder, Laws.Africa</span></div>
+          <p class="ep-summary">Laws.Africa has put the legislation of more than 20 African countries online, free to read. Greg, a former AWS engineer, explains why it runs as a nonprofit, the slow work of folding amendments into the current version of a law, building a remote team across the continent, and where AI helps and hurts in legal research.</p>
+          <ul class="ep-topics" aria-label="Topics"><li>Open access to law</li><li>Nonprofit models</li><li>Remote teams across Africa</li><li>AI in legal research</li></ul>
+          <div class="ep-links"><a href="https://laws.africa" target="_blank" rel="noopener">laws.africa &rarr;</a><a href="https://lawlibrary.org.za" target="_blank" rel="noopener">lawlibrary.org.za &rarr;</a><a href="https://www.youtube.com/watch?v=-FM5FDrid80" target="_blank" rel="noopener">Watch on YouTube &rarr;</a></div>
         </div>
-      </div>
-
+      </article>
       <!-- EP 10 -->
-      <div class="episode-item">
-        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/Xg0zzuZ1Jf0?si=RMgLIdHodWk8mifM&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk EP10">
-          <img src="https://i.ytimg.com/vi/Xg0zzuZ1Jf0/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk EP10" loading="lazy">
+      <article class="episode-item" id="episode-10">
+        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/Xg0zzuZ1Jf0?si=RMgLIdHodWk8mifM&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 10 with Krysia Narramore">
+          <img src="https://i.ytimg.com/vi/Xg0zzuZ1Jf0/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 10 with Krysia Narramore" loading="lazy">
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
         </div>
         <div class="episode-body">
-          <span class="episode-num">Episode 10</span>
-          <div class="episode-title">Buying a Cape Town Apartment? Krysia Narramore on What nobody tells you about Body Corporates</div>
+          <span class="episode-num">Episode 10 &middot; 5 June 2026</span>
+          <h3 class="episode-title">Buying a Cape Town Apartment? Krysia Narramore on What Nobody Tells You About Body Corporates</h3>
+          <div class="ep-guest"><span class="ep-guest-name">Krysia Narramore</span><span class="ep-guest-role">Independent professional trustee and long-time CTO member</span></div>
+          <p class="ep-summary">Krysia bought a flat in a 187-unit building without knowing what a body corporate was, and ended up a trustee. She explains levies, reserve funds and ten-year maintenance plans, how short-term rentals change the picture, and the five things to check before you make an offer on a sectional title flat in Cape Town.</p>
+          <ul class="ep-topics" aria-label="Topics"><li>Body corporates</li><li>Levies and reserve funds</li><li>Short-term rentals</li><li>A buyer&#x27;s checklist</li></ul>
+          <div class="ep-links"><a href="https://www.youtube.com/watch?v=Xg0zzuZ1Jf0" target="_blank" rel="noopener">Watch on YouTube &rarr;</a></div>
         </div>
-      </div>
-
+      </article>
       <!-- EP 9 -->
-      <div class="episode-item">
-        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/1ZLrUjwwJ-Q?si=kXMMZEoum2RGUAvK&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk EP9">
-          <img src="https://i.ytimg.com/vi/1ZLrUjwwJ-Q/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk EP9" loading="lazy">
+      <article class="episode-item" id="episode-9">
+        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/1ZLrUjwwJ-Q?si=kXMMZEoum2RGUAvK&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 9 with Nat Chrzanowska">
+          <img src="https://i.ytimg.com/vi/1ZLrUjwwJ-Q/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 9 with Nat Chrzanowska" loading="lazy">
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
         </div>
         <div class="episode-body">
-          <span class="episode-num">Episode 9</span>
-          <div class="episode-title">Beyond the Logo: Storytelling, ethics and Building a brand that lasts with Nat Chrzanowska</div>
+          <span class="episode-num">Episode 9 &middot; 17 April 2026</span>
+          <h3 class="episode-title">Beyond the Logo: Storytelling, Ethics and Building a Brand That Lasts with Nat Chrzanowska</h3>
+          <div class="ep-guest"><span class="ep-guest-name">Nat Chrzanowska</span><span class="ep-guest-role">Freelance brand and digital strategist</span></div>
+          <p class="ep-summary">Nat&#x27;s path runs from Poland to Cape Town, and from full-time roles to freelancing for global B2B brands. We get into how a good idea becomes a campaign, making content that lands in a crowded feed, and how she uses AI as a tool rather than a replacement, including the LinkedIn post on AI that went viral.</p>
+          <ul class="ep-topics" aria-label="Topics"><li>Brand strategy</li><li>Going freelance</li><li>Content at volume</li><li>AI and ethics</li></ul>
+          <div class="ep-links"><a href="https://www.linkedin.com/in/nat-chrzanowska/" target="_blank" rel="noopener">LinkedIn &rarr;</a><a href="https://www.youtube.com/watch?v=1ZLrUjwwJ-Q" target="_blank" rel="noopener">Watch on YouTube &rarr;</a></div>
         </div>
-      </div>
-
+      </article>
       <!-- EP 8 -->
-      <div class="episode-item">
-        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/N4V4JJ7EByY?si=P_15ZSeBDOHwuGuk&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk EP8">
-          <img src="https://i.ytimg.com/vi/N4V4JJ7EByY/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk EP8" loading="lazy">
+      <article class="episode-item" id="episode-8">
+        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/N4V4JJ7EByY?si=P_15ZSeBDOHwuGuk&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 8 with Stuart Fairbairns">
+          <img src="https://i.ytimg.com/vi/N4V4JJ7EByY/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 8 with Stuart Fairbairns" loading="lazy">
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
         </div>
         <div class="episode-body">
-          <span class="episode-num">Episode 8</span>
-          <div class="episode-title">The Paycheck was good. The Life wasn't. So I changed it. With Stuart Fairbairns</div>
+          <span class="episode-num">Episode 8 &middot; 10 April 2026</span>
+          <h3 class="episode-title">The Paycheck Was Good. The Life Wasn&#x27;t. So I Changed It. With Stuart Fairbairns</h3>
+          <div class="ep-guest"><span class="ep-guest-name">Stuart Fairbairns</span><span class="ep-guest-role">Executive coach and founder, Motivate Coaching</span></div>
+          <p class="ep-summary">Pop-up bars in Camps Bay, fine art at Ruth Prowse, corporate digital strategy, conservation work, and now executive coaching. Stuart talks about knowing when it&#x27;s time to change direction, why the biggest shifts often happen quietly, and his upcoming book, Do It Your Way.</p>
+          <ul class="ep-topics" aria-label="Topics"><li>Career pivots</li><li>Self-trust</li><li>Leadership</li><li>Psychological safety</li></ul>
+          <div class="ep-links"><a href="https://www.motivate-coaching.com" target="_blank" rel="noopener">Motivate Coaching &rarr;</a><a href="https://www.motivate-coaching.com/thelivingroom" target="_blank" rel="noopener">The Living Room &rarr;</a><a href="/blog/career-pivot-stuart-fairbairns">Read the write-up &rarr;</a><a href="https://www.youtube.com/watch?v=N4V4JJ7EByY" target="_blank" rel="noopener">Watch on YouTube &rarr;</a></div>
         </div>
-      </div>
-
+      </article>
       <!-- EP 7 -->
-      <div class="episode-item">
-        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/NHsLd5WfP_U?si=YKGr0Gy7usKjSZ1i&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk EP7">
-          <img src="https://i.ytimg.com/vi/NHsLd5WfP_U/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk EP7" loading="lazy">
+      <article class="episode-item" id="episode-7">
+        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/NHsLd5WfP_U?si=YKGr0Gy7usKjSZ1i&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 7 with Andre Timms">
+          <img src="https://i.ytimg.com/vi/NHsLd5WfP_U/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 7 with Andre Timms" loading="lazy">
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
         </div>
         <div class="episode-body">
-          <span class="episode-num">Episode 7</span>
-          <div class="episode-title">Why Search Ads Beat Social Media every time and other insights from Andre Timms, a Google Partner</div>
+          <span class="episode-num">Episode 7 &middot; 2 April 2026</span>
+          <h3 class="episode-title">Why Search Ads Beat Social Media Every Time, and Other Insights from Andre Timms, a Google Partner</h3>
+          <div class="ep-guest"><span class="ep-guest-name">Andre Timms</span><span class="ep-guest-role">Google Partner and search ads specialist</span></div>
+          <p class="ep-summary">Andre moved from hospitality into digital marketing and now runs search campaigns across industries and markets. He explains why so many small businesses waste money on Google Ads, why Google&#x27;s own recommendations can push your spend up, and why someone searching for you is usually worth more than someone scrolling past.</p>
+          <ul class="ep-topics" aria-label="Topics"><li>Google Ads</li><li>SEO vs search ads</li><li>Keywords and intent</li><li>AI in marketing</li></ul>
+          <div class="ep-links"><a href="https://www.youtube.com/watch?v=NHsLd5WfP_U" target="_blank" rel="noopener">Watch on YouTube &rarr;</a></div>
         </div>
-      </div>
-
+      </article>
       <!-- EP 6 -->
-      <div class="episode-item">
-        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/6NB80aFf-OE?si=Tt3ec9GtufKBkVg6&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk EP6">
-          <img src="https://i.ytimg.com/vi/6NB80aFf-OE/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk EP6" loading="lazy">
+      <article class="episode-item" id="episode-6">
+        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/6NB80aFf-OE?si=Tt3ec9GtufKBkVg6&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 6 with Thorsten Rauser">
+          <img src="https://i.ytimg.com/vi/6NB80aFf-OE/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 6 with Thorsten Rauser" loading="lazy">
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
         </div>
         <div class="episode-body">
-          <span class="episode-num">Episode 6</span>
-          <div class="episode-title">Apple (nearly) broke his business, so he went to Cupertino. With Thorsten Rauser</div>
+          <span class="episode-num">Episode 6 &middot; 27 March 2026</span>
+          <h3 class="episode-title">Apple (Nearly) Broke His Business, So He Went to Cupertino. With Thorsten Rauser</h3>
+          <div class="ep-guest"><span class="ep-guest-name">Thorsten Rauser</span><span class="ep-guest-role">Founder, Binary Family</span></div>
+          <p class="ep-summary">After investors pushed him out of his first startup, Thorsten moved from Germany to Cape Town and founded Binary Family in 2006. When an App Store change wiped out his visibility, he rallied other developers behind a petition and ended up in Cupertino, across the table from the person behind the change.</p>
+          <ul class="ep-topics" aria-label="Topics"><li>Startups</li><li>App Store discoverability</li><li>Game development</li><li>Moving to Cape Town</li></ul>
+          <div class="ep-links"><a href="https://thebinaryfamily.com/" target="_blank" rel="noopener">thebinaryfamily.com &rarr;</a><a href="https://www.youtube.com/watch?v=6NB80aFf-OE" target="_blank" rel="noopener">Watch on YouTube &rarr;</a></div>
         </div>
-      </div>
-
+      </article>
       <!-- EP 5 -->
-      <div class="episode-item">
-        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/aYuK4gl20VQ?si=JrW4xR3w06LhlNtP&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk EP5">
-          <img src="https://i.ytimg.com/vi/aYuK4gl20VQ/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk EP5" loading="lazy">
+      <article class="episode-item" id="episode-5">
+        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/aYuK4gl20VQ?si=JrW4xR3w06LhlNtP&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 5 with Tanya Chikopera">
+          <img src="https://i.ytimg.com/vi/aYuK4gl20VQ/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 5 with Tanya Chikopera" loading="lazy">
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
         </div>
         <div class="episode-body">
-          <span class="episode-num">Episode 5</span>
-          <div class="episode-title">Building Battora: Tech, Creativity and Africa's untold stories with Tanya Chikopera</div>
+          <span class="episode-num">Episode 5 &middot; 10 March 2026</span>
+          <h3 class="episode-title">Building Battora: Tech, Creativity and Africa&#x27;s Untold Stories with Tanya Chikopera</h3>
+          <div class="ep-guest"><span class="ep-guest-name">Tanya Chikopera</span><span class="ep-guest-role">Founder, Battora</span></div>
+          <p class="ep-summary">Tanya left a stable tech career to build Battora, a platform that helps African musicians, filmmakers, storytellers and visual artists get discovered, booked and funded. We talk about building a startup while working full-time, protecting creative work online, and why human storytelling matters more, not less, with AI in the room.</p>
+          <ul class="ep-topics" aria-label="Topics"><li>The creative economy</li><li>Founding while employed</li><li>AI and authenticity</li><li>African storytelling</li></ul>
+          <div class="ep-links"><a href="https://www.battora.com/" target="_blank" rel="noopener">battora.com &rarr;</a><a href="https://www.youtube.com/watch?v=aYuK4gl20VQ" target="_blank" rel="noopener">Watch on YouTube &rarr;</a></div>
         </div>
-      </div>
-
+      </article>
       <!-- EP 4 -->
-      <div class="episode-item">
-        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/9Ya17fyAAuc?si=GAoxT7BAki07Q4jX&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk EP4">
-          <img src="https://i.ytimg.com/vi/9Ya17fyAAuc/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk EP4" loading="lazy">
+      <article class="episode-item" id="episode-4">
+        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/9Ya17fyAAuc?si=GAoxT7BAki07Q4jX&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 4 with Igarashi Harumi">
+          <img src="https://i.ytimg.com/vi/9Ya17fyAAuc/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 4 with Igarashi Harumi" loading="lazy">
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
         </div>
         <div class="episode-body">
-          <span class="episode-num">Episode 4</span>
-          <div class="episode-title">Taiwan to Cape Town, journey of a content creator with Igarashi Harumi</div>
+          <span class="episode-num">Episode 4 &middot; 25 February 2026</span>
+          <h3 class="episode-title">Taiwan to Cape Town: Journey of a Content Creator with Igarashi Harumi</h3>
+          <div class="ep-guest"><span class="ep-guest-name">Igarashi Harumi</span><span class="ep-guest-role">Content creator</span></div>
+          <p class="ep-summary">Igarashi went from journalism to content creation and now has close to 150,000 followers, splitting her year between Taiwan and Cape Town. She shares how she built a loyal community, the practical side of making content pay, and what it takes to keep storytelling going as a career.</p>
+          <ul class="ep-topics" aria-label="Topics"><li>Content creation</li><li>Building a community</li><li>Making content pay</li><li>Living between cultures</li></ul>
+          <div class="ep-links"><a href="https://www.instagram.com/lgarashii/" target="_blank" rel="noopener">Instagram &rarr;</a><a href="https://www.youtube.com/@igarashiharumii" target="_blank" rel="noopener">YouTube &rarr;</a><a href="https://www.youtube.com/watch?v=9Ya17fyAAuc" target="_blank" rel="noopener">Watch on YouTube &rarr;</a></div>
         </div>
-      </div>
-
+      </article>
       <!-- EP 3 -->
-      <div class="episode-item">
-        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/xek_0yd-jsw?si=TxNDNRjONHZ3NLTN&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk EP3">
-          <img src="https://i.ytimg.com/vi/xek_0yd-jsw/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk EP3" loading="lazy">
+      <article class="episode-item" id="episode-3">
+        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/xek_0yd-jsw?si=TxNDNRjONHZ3NLTN&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 3 with Jordan Levinson">
+          <img src="https://i.ytimg.com/vi/xek_0yd-jsw/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 3 with Jordan Levinson" loading="lazy">
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
         </div>
         <div class="episode-body">
-          <span class="episode-num">Episode 3</span>
-          <div class="episode-title">Making Healthcare in Africa Smarter with Data, and a cold Coca-Cola, with Jordan Levinson</div>
+          <span class="episode-num">Episode 3 &middot; 23 April 2025</span>
+          <h3 class="episode-title">Making Healthcare in Africa Smarter with Data, and a Cold Coca-Cola, with Jordan Levinson</h3>
+          <div class="ep-guest"><span class="ep-guest-name">Jordan Levinson</span><span class="ep-guest-role">Digital transformation specialist, Project Last Mile</span></div>
+          <p class="ep-summary">Jordan works where technology, data and healthcare meet. With Project Last Mile she draws on Coca-Cola&#x27;s distribution know-how to get medicines and equipment to remote communities across Africa. We also talk about what the USAID funding cuts mean on the ground, and her move from New York to Cape Town.</p>
+          <ul class="ep-topics" aria-label="Topics"><li>Healthcare supply chains</li><li>Public-private partnerships</li><li>Data for health</li><li>New York to Cape Town</li></ul>
+          <div class="ep-links"><a href="https://www.youtube.com/watch?v=xek_0yd-jsw" target="_blank" rel="noopener">Watch on YouTube &rarr;</a></div>
         </div>
-      </div>
-
+      </article>
       <!-- EP 2 -->
-      <div class="episode-item">
-        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/Xnt4zBMexps?si=HJr2fbGXBZcVbgm-&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk EP2">
-          <img src="https://i.ytimg.com/vi/Xnt4zBMexps/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk EP2" loading="lazy">
+      <article class="episode-item" id="episode-2">
+        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/Xnt4zBMexps?si=HJr2fbGXBZcVbgm-&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 2 with Mark Risk">
+          <img src="https://i.ytimg.com/vi/Xnt4zBMexps/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 2 with Mark Risk" loading="lazy">
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
         </div>
         <div class="episode-body">
           <span class="episode-num">Episode 2</span>
-          <div class="episode-title">If Video killed the Radio Star, is AI killing the Creative? With Mark Risk</div>
+          <h3 class="episode-title">If Video Killed the Radio Star, Is AI Killing the Creative? With Mark Risk</h3>
+          <div class="ep-guest"><span class="ep-guest-name">Mark Risk</span></div>
+          <p class="ep-summary">Mark is back for a second conversation, this time on what AI means for creative work and the people who make it.</p>
+          <ul class="ep-topics" aria-label="Topics"><li>AI and creativity</li></ul>
+          <div class="ep-links"><a href="https://www.youtube.com/watch?v=Xnt4zBMexps" target="_blank" rel="noopener">Watch on YouTube &rarr;</a></div>
         </div>
-      </div>
-
+      </article>
       <!-- EP 1 -->
-      <div class="episode-item">
-        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/d9gXaH6AocM?si=4rhkE5Nck_8kA5L3&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk EP1">
-          <img src="https://i.ytimg.com/vi/d9gXaH6AocM/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk EP1" loading="lazy">
+      <article class="episode-item" id="episode-1">
+        <div class="yt-facade" onclick="loadYT(this, 'https://www.youtube.com/embed/d9gXaH6AocM?si=4rhkE5Nck_8kA5L3&autoplay=1')" role="button" aria-label="Play Who's Behind the Desk episode 1 with Mark Risk">
+          <img src="https://i.ytimg.com/vi/d9gXaH6AocM/maxresdefault.jpg" onload="ytThumbCheck(this)" onerror="ytThumbFallback(this)" alt="Who's Behind the Desk episode 1 with Mark Risk" loading="lazy">
           <div class="yt-play">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
           </div>
         </div>
         <div class="episode-body">
           <span class="episode-num">Episode 1</span>
-          <div class="episode-title">Storyboard to Screen with Mark Risk</div>
+          <h3 class="episode-title">Storyboard to Screen with Mark Risk</h3>
+          <div class="ep-guest"><span class="ep-guest-name">Mark Risk</span></div>
+          <p class="ep-summary">Where it all started. The first conversation recorded in the CTO studio, with Mark Risk on taking an idea from storyboard to screen.</p>
+          <ul class="ep-topics" aria-label="Topics"><li>Film and video production</li></ul>
+          <div class="ep-links"><a href="https://www.youtube.com/watch?v=d9gXaH6AocM" target="_blank" rel="noopener">Watch on YouTube &rarr;</a></div>
         </div>
-      </div>
-
+      </article>
     </div>
   </div>
 </section>
@@ -411,31 +472,30 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
 
 <!-- FOOTER -->
 <footer>
-  <div>
+  <div class="footer-brand">
     <a href="/" class="nav-logo">Cape Town <span>Office</span></a>
     <div class="footer-address">
-      62 Roeland Street, 3rd floor<br>
-      Gardens, Cape Town, 8001<br>
-      <a href="tel:+27211003608">021 100 3608</a><br>
+      62 Roeland Street, Gardens<br>
+      Cape Town, 2011 to 2026<br>
       <a href="mailto:info@capetownoffice.com">info@capetownoffice.com</a>
     </div>
   </div>
   <div class="footer-col">
-    <h4>Membership</h4>
+    <h4>Community</h4>
     <ul>
-      <li><a href="/hybrid-coworking">Hybrid / Flexi</a></li>
-      <li><a href="/dedicated">Dedicated desk</a></li>
-      <li><a href="/teams">Teams & Projects</a></li>
-      <li><a href="/day-pass">Day pass</a></li>
+      <li><a href="/podcast">Who's Behind the Desk</a></li>
+      <li><a href="https://www.instagram.com/capetownoffice/" target="_blank" rel="noopener">The Lunch Club</a></li>
+      <li><a href="https://wa.me/27717620960?text=Hi%20Lizelle%2C%20I%27d%20like%20to%20join%20the%20CTO%20community." target="_blank" rel="noopener">WhatsApp group</a></li>
+      <li><a href="/#subscribe">CTO Dispatch</a></li>
     </ul>
   </div>
   <div class="footer-col">
-    <h4>The space</h4>
+    <h4>The story</h4>
     <ul>
-      <li><a href="/podcast-studio">Podcast studio</a></li>
-      <li><a href="/east-city">East City</a></li>
       <li><a href="/about">About CTO</a></li>
-      <li><a href="/faqs">FAQs</a></li>
+      <li><a href="/gallery">Gallery</a></li>
+      <li><a href="/east-city">East City</a></li>
+      <li><a href="/blog">Blog</a></li>
     </ul>
   </div>
   <div class="footer-col">
@@ -444,16 +504,16 @@ footer { background: var(--charcoal); padding: 56px 40px 40px; display: grid; gr
       <li><a href="https://www.instagram.com/capetownoffice/" target="_blank" rel="noopener">Instagram</a></li>
       <li><a href="https://www.linkedin.com/company/cape-town-office" target="_blank" rel="noopener">LinkedIn</a></li>
       <li><a href="https://www.facebook.com/capetownoffice" target="_blank" rel="noopener">Facebook</a></li>
-      <li><a href="/podcast">Podcast</a></li>
+      <li><a href="https://www.youtube.com/watch?v=-pRn18pUXAw&amp;list=PLw_xt8MlppYLWimYcwPmuQEZIUnYjGtKr" target="_blank" rel="noopener">YouTube</a></li>
     </ul>
   </div>
   <div class="footer-bottom">
-    <span>&copy; 2026 Cape Town Office. All rights reserved. <a href="/privacy-policy" style="color:rgba(255,255,255,0.22);text-decoration:none;">Privacy policy</a></span>
-    <span>Est. 2011 &middot; 62 Roeland Street, Cape Town</span>
-    <span>Photography by <a href="https://www.mapodile.com" target="_blank" rel="noopener">Mapodile Mkhabela</a> &middot; CTO member since 2019 &middot; Getty Images</span>
+    <span>© 2026 Cape Town Office. All rights reserved. <a href="/privacy-policy" style="color:rgba(255,255,255,0.22);text-decoration:none;">Privacy policy</a></span>
+    <span>Est. 2011 · Closed its doors on 27 November 2026</span>
+    <span>Photography by <a href="https://www.mapodile.com" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.4);text-decoration:none;">Mapodile Mkhabela</a> · CTO member since 2019 · Getty Images</span>
   </div>
-  <div class="footer-keywords">
-    Cape Town Office is Cape Town's original coworking space, open since 2011. Also known as shared office space, hot desking, flexible office space, serviced offices and short-term office rental in Cape Town. Whatever you call it, we've been doing it longer than anyone else in the city. <a href="/shared-office-space-cape-town" style="color:rgba(255,255,255,0.75);">Learn more</a>.
+  <div class="footer-keywords" style="grid-column:1/-1;">
+    Cape Town Office was Cape Town's original coworking space, at 62 Roeland Street in the East City from 2011 until it closed its doors on 27 November 2026. The community carries on through The Lunch Club, Who's Behind the Desk and the CTO Dispatch.
   </div>
 </footer>
 
